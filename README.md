@@ -46,8 +46,8 @@ Here are some ideas to get you started:
 
 **242+ merged pull requests** across external repositories
 ### Web3
-[x] [`dojoengine/dojo`](https://github.com/dojoengine/dojo) (Rust CLI)
-[x] [`lfglabs-dev/app.starknet.id`](https://github.com/lfglabs-dev/app.starknet.id) (7 PRs)
+- [x] [`dojoengine/dojo`](https://github.com/dojoengine/dojo) (Rust CLI)
+- [x] [`lfglabs-dev/app.starknet.id`](https://github.com/lfglabs-dev/app.starknet.id) (7 PRs)
 ...
 
 ### AI
