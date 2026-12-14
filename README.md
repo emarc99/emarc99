@@ -21,7 +21,7 @@ Here are some ideas to get you started:
 
 | Project | Award | Event | Links |
 | :--- | :--- | :--- | :--- |
-| **Writ** | Winner · Best workflow with CRE *(co-winner with LEI Gate)* | BLI Legal Tech Hackathon 2026 · Chainlink | [Announcement](https://x.com/bli_tools/status/2132242688359440558) · [Code](https://github.com/emarc99/writ-dockett) |
+| **Writ** | Winner · Best workflow with CRE | BLI Legal Tech Hackathon 2026 · Chainlink | [Announcement](https://x.com/bli_tools/status/2132242688359440558) · [Code](https://github.com/emarc99/writ-dockett) |
 | **Òjà** | 1st Place · Top 3 Overall *(built with Grok)* | MLH Solana Hackathon | [Proof](https://www.mlh.com/events/solana-hackathon/submissions) · [Live](https://oja-sash.vercel.app) · [Code](https://github.com/emarc99/oja) |
 | **AquaGhost Protocol** | Winner, Chainlink Liquidation Protection | ETHOnline 2026 | [Proof](https://ethglobal.com/showcase/aquaghost-protocol-0hcss) · [Code](https://github.com/emarc99/ghost-protocol) |
 | **Ghost Visitors** | Best Use of GitHub Copilot | Hacktoberfest 2026 DEV Challenge | [Proof](https://dev.to/devteam/congrats-to-the-hacktoberfest-open-source-ai-challenge-week-4-ghost-in-the-machine-winners-nok) · [Code](https://github.com/emarc99/ghost-visitors) |
